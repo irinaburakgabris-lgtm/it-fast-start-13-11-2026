@@ -1,117 +1,59 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="uk">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Викладачкагеографії</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Форма з використанням псевдоелементів</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <main>
+    
+      <h1 class="main-title">Форма з елементами</h1>
 
-    <header class="hero">
-      <div class="container">
-        <nav class="nav">
-          <ul class="nav-list">
-            <li><a href="#"class="nav-link active">HOMEPAGE</a></li>
-            <li><a href="#about"class="nav-link">ABOUT AUTHOR</a></li>
-            <li><a href="#works"class="nav-link">WORKS</a></li>
-            <li><a href="#process"class="nav-link">PROCESS</a></li>
-            <li><a href="#contacts"class="nav-link">CONTACTS</a></li>
+    <form class="custom-form">
+      <h2 clas="form-title">Якась форма, <br>яка щось робить:</h2>
 
-          </ul>
-        </nav>
+      <fieldset class="form-group">
+        <legend> Виберіть один з варіантів</legend>
 
-      <div class="hero-content">
-      <h1 class="hero-title">Викладачка географії</h1>
-        <p class="hero-text">
-      я люблю танцювати соціальні танці та подорожувати в гори
-        </p>
-        <a href="#contacts"class=btn>ПИШИ МЕНІ</a>
-        </div>
-        </div>
-      </header>
+        <label class="radio-label">
+            <input type="radio" name="choice" checked>
+            <span>Перший</span>
+          </label>
+
+        <label class="radio-label">
+          <input type="radio" name="choice">
+          <span>Другий</span>
+        </label>
+
+        <label class="radio-label">
+          <input type="radio" name="choice">
+          <span>Третій</span>
+       </label>
+      </fieldset>
+
+      <fieldset class="form-group">
+        <legend>Виберіть додаткові варіанти</legend>
+
         
-    </main>
-    <section id="about"class="about">
-      <div class="container">
-        <h2 class="section-title">Про мене</h2>
-        <p class="section-text">
-          Здійснюю наукові дослідження ландшафтів містечок Поділля
-        </p>
-      </div>
-    </section>
+          <label class="check-label check-mark">
+            <input type="checkbox" checked>
+            <span>Якись варіант відповіді</span>
+          </label>
 
-    <section id="works" class="stats">
-      <div class="container stats-grid">
-        <div class="stat-item">
-          <i class="fa-solid fa-folder-open stat-icon"></i>
-          <div>
-          <div class="stat-number">40</div>
-          <div class="stat-label">project</div>
-        </div>
-      </div>
+          <label class="check-label check-toggle">
+            <input type="checkbox">
+            <span>Інший варіант відповіді</span>
+          </label>
 
-        <div class="stat-item">
-         <i class="fa-solid fa-folder-open stat-icon"></i>
-          <div>
-          <div class="stat-number">40</div>
-          <div class="stat-label">project</div>
-        </div>
-      </div>
-         <div class="stat-item">
-         <i class="fa-solid fa-folder-open stat-icon"></i>
-          <div>
-          <div class="stat-number">40</div>
-          <div class="stat-label">project</div>
-        </div>
-        </div>
+           <label class="check-label check-power">
+            <input type="checkbox">
+            <span>Ще варіант відповіді</span>
+          </label>
+          </fieldset>
 
-         <div class="stat-item">
-         <i class="fa-solid fa-folder-open stat-icon"></i>
-          <div>
-          <div class="stat-number">40</div>
-          <div class="stat-label">project</div>
-        </div>
-      </div>
-       
-      <div class="stat-item">
-         <i class="fa-solid fa-folder-open stat-icon"></i>
-          <div>
-          <div class="stat-number">40</div>
-          <div class="stat-label">project</div>
-        </div>
-        </div>
-
-         <div class="stat-item">
-          <i class="fa-solid fa-folder-open stat-icon"></i>
-          <div>
-          <div class="stat-number">40</div>
-          <div class="stat-label">project</div>
-        </div>
-       </div>
-      </section>
-
-      <section id="process" class="process">
-        <div class="container">
-          <h2 class="section-title">Як я працюю</h2>
-          <p class="section-text">i love you</p>
-
-          <div class="video-wrapper">
-          <img src="./весілля.jpg" alt="весілля" class="video-poster" />
-          <button class="play-btn" aria-label="Play video">▶</button>
-          </div>
-          </div>
-    </section>
-    </main>
-
-    <footer id="contacts" class="footer">
-      <div class="container">
-        <div class="footer-name">Ірина Габрись</div>
-        <div class="footer-copy">(c) 2026. Wisdom page</div>
-        </div>
-      </footer>
-
-  </body>
+      <button type="submit" class="btn" >Send</button>
+    </form>
+</body>
 </html>
