@@ -1,59 +1,22 @@
-<!DOCTYPE html>
-<html lang="uk">
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Форма з використанням псевдоелементів</title>
-  <link rel="stylesheet" href="styles/style.css">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Анимации в CSS</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animation.css">
 </head>
 <body>
-  <main>
-    
-      <h1 class="main-title">Форма з елементами</h1>
-
-    <form class="custom-form">
-      <h2 clas="form-title">Якась форма, <br>яка щось робить:</h2>
-
-      <fieldset class="form-group">
-        <legend> Виберіть один з варіантів</legend>
-
-        <label class="radio-label">
-            <input type="radio" name="choice" checked>
-            <span>Перший</span>
-          </label>
-
-        <label class="radio-label">
-          <input type="radio" name="choice">
-          <span>Другий</span>
-        </label>
-
-        <label class="radio-label">
-          <input type="radio" name="choice">
-          <span>Третій</span>
-       </label>
-      </fieldset>
-
-      <fieldset class="form-group">
-        <legend>Виберіть додаткові варіанти</legend>
-
-        
-          <label class="check-label check-mark">
-            <input type="checkbox" checked>
-            <span>Якись варіант відповіді</span>
-          </label>
-
-          <label class="check-label check-toggle">
-            <input type="checkbox">
-            <span>Інший варіант відповіді</span>
-          </label>
-
-           <label class="check-label check-power">
-            <input type="checkbox">
-            <span>Ще варіант відповіді</span>
-          </label>
-          </fieldset>
-
-      <button type="submit" class="btn" >Send</button>
-    </form>
+  <main class="main-wrapper">
+    <section class="container">
+      <div class="sun"></div>
+      <div class="cloud cloud_1"></div>
+      <div class="cloud cloud_2"></div>
+      <div class="cloud cloud_3"></div>
+      <div class="mount"></div>
+    </section>
+  </main>
 </body>
 </html>
