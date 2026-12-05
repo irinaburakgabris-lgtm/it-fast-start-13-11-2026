@@ -1,0 +1,54 @@
+.container {
+  animation: sky-cycle 20s linear infinite alternate;
+}
+
+.sun {
+  width: 100px;
+  height: 100px;
+  background-color: #ffcc00;
+  border-radius: 50%;
+  position: absolute;
+  top: 10vh;
+  left: -15%;
+  z-index: 1;
+  box-shadow: 0 0 30px rgba(255, 165, 0, 0.8);
+  animation: move-right 30s linear infinite;
+}
+
+.cloud {
+  position: absolute;
+  z-index: 2;
+}
+
+.cloud_1 {
+  top: 8vh;
+  left: -25%;
+  animation: move-right 20s linear infinite;
+}
+
+.cloud_2 {
+  top: 22vh;
+  left: -25%;
+  animation: move-right 26s linear infinite;
+  animation-delay: -9s;
+}
+
+.cloud_3 {
+  top: 15vh;
+  left: -25%;
+  animation: move-right 16s linear infinite;
+  animation-delay: -4s;
+}
+
+.mount {
+  z-index: 2;
+}
+
+@keyframes move-right {
+  0% {
+    left: -25%;
+  }
+  100% {
+    left: 105%;
+  }
+}
